@@ -1,0 +1,856 @@
+{
+  "categories": [
+    {
+      "id": "cat-1",
+      "slug": "sofas-lounge",
+      "name": "Sofas & Lounge Chairs",
+      "tagline": "Sculptural silhouettes built for slow living",
+      "description": "Generous modular volumes, curved bouclé islands, and low-slung lounge armchairs that anchor contemporary rooms.",
+      "accentColor": "#455BFF",
+      "textColor": "#F6F1E8",
+      "image": "/images/sofa-living-editorial.jpg",
+      "order": 1
+    },
+    {
+      "id": "cat-2",
+      "slug": "dining-tables",
+      "name": "Dining Tables",
+      "tagline": "Architectural slabs for gathering & ritual",
+      "description": "Monolithic oak, honed travertine, and chamfered timber dining tables sculpted for communal rhythm.",
+      "accentColor": "#FF7849",
+      "textColor": "#20201E",
+      "image": "/images/table-dining-oak.jpg",
+      "order": 2
+    },
+    {
+      "id": "cat-3",
+      "slug": "chairs",
+      "name": "Chairs",
+      "tagline": "Tactile posture studies in timber & steel",
+      "description": "Expressive dining chairs, woven accents, and cantilevered silhouettes engineered for effortless poise.",
+      "accentColor": "#D9F36A",
+      "textColor": "#20201E",
+      "image": "/images/chair-midcentury-sunlit.jpg",
+      "order": 3
+    },
+    {
+      "id": "cat-4",
+      "slug": "beds",
+      "name": "Beds",
+      "tagline": "Quiet architectural sanctuaries",
+      "description": "Low-profile platform frames dressed in washed linen, smoked oak, and cushioned bolster geometry.",
+      "accentColor": "#B9C8AE",
+      "textColor": "#20201E",
+      "image": "/images/bed-minimal-linen.jpg",
+      "order": 4
+    },
+    {
+      "id": "cat-5",
+      "slug": "storage-cabinets",
+      "name": "Storage & Cabinets",
+      "tagline": "Rhythmic joinery meets playful utility",
+      "description": "Fluted credenzas, architectural sideboards, and concealed storage objects with tactile stone and lacquer accents.",
+      "accentColor": "#C8B8FF",
+      "textColor": "#20201E",
+      "image": "/images/cabinet-sideboard-modern.jpg",
+      "order": 5
+    },
+    {
+      "id": "cat-6",
+      "slug": "lighting",
+      "name": "Lighting",
+      "tagline": "Atmospheric glass & warm diffused glow",
+      "description": "Sculptural floor totems, ceramic pendants, and shadow-casting ambient luminaires for evening warmth.",
+      "accentColor": "#FF7849",
+      "textColor": "#F6F1E8",
+      "image": "/images/lamp-sculptural-floor.jpg",
+      "order": 6
+    },
+    {
+      "id": "cat-7",
+      "slug": "home-decor",
+      "name": "Home Decor",
+      "tagline": "Ceramic vessels & tactile room accents",
+      "description": "Hand-thrown stoneware vessels, travertine plinth trays, and quiet sculptural objects that complete a space.",
+      "accentColor": "#455BFF",
+      "textColor": "#F6F1E8",
+      "image": "/images/decor-ceramic-tray.jpg",
+      "order": 7
+    },
+    {
+      "id": "cat-8",
+      "slug": "office-furniture",
+      "name": "Office Furniture",
+      "tagline": "Calm focus for creative studios",
+      "description": "Warm timber writing desks, architectural studio tables, and tactile workspace storage without corporate coldness.",
+      "accentColor": "#B9C8AE",
+      "textColor": "#20201E",
+      "image": "/images/office-atelier-desk.jpg",
+      "order": 8
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-nuvola-sofa",
+      "slug": "nuvola-curved-boucle-sofa",
+      "name": "Nuvola Curved Island Sofa",
+      "categorySlug": "sofas-lounge",
+      "categoryName": "Sofas & Lounge Chairs",
+      "shortDescription": "A sweeping crescent sofa wrapped in heavyweight Belgian bouclé with soft, cloud-like bolster geometry.",
+      "designStory": "Conceived as a sculptural horizon for open living rooms, Nuvola softens architectural corners with a continuous 24-degree radius sweep. Deep multi-density upholstery cradles the body while keeping a crisp, gallery-ready profile from every angle.",
+      "material": "Belgian Wool Bouclé, Kiln-Dried Beech Frame, Natural Latex Core",
+      "dimensions": "W 268 × D 114 × H 74 cm (Seat H 41 cm)",
+      "weight": "86 kg",
+      "year": "2026",
+      "editionNote": "Studio Signature Series",
+      "featured": true,
+      "layoutSize": "hero",
+      "accentColor": "#455BFF",
+      "images": [
+        "/images/sofa-sunlit-cream.jpg",
+        "/images/sofa-boucle-neutral.jpg",
+        "/images/sofa-living-editorial.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Warm Chalk",
+          "hex": "#F3EDE0",
+          "finish": "Heavyweight Bouclé"
+        },
+        {
+          "name": "Electric Cobalt",
+          "hex": "#455BFF",
+          "finish": "Brushed Wool Velvet"
+        },
+        {
+          "name": "Soft Lavender",
+          "hex": "#C8B8FF",
+          "finish": "Milled Felt"
+        },
+        {
+          "name": "Muted Sage",
+          "hex": "#B9C8AE",
+          "finish": "Linen Weave"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Frame Construction",
+          "value": "Kiln-dried European beechwood & birch ply"
+        },
+        {
+          "label": "Cushioning",
+          "value": "Dual-density HR foam wrapped in down-alternative"
+        },
+        {
+          "label": "Base Detail",
+          "value": "Recessed matte charcoal plinth"
+        },
+        {
+          "label": "Seating Capacity",
+          "value": "3–4 persons comfortably"
+        }
+      ],
+      "threeDShape": "sofa",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-alto-lounge",
+      "slug": "alto-plinth-modular-sofa",
+      "name": "Alto Plinth Modular Sofa",
+      "categorySlug": "sofas-lounge",
+      "categoryName": "Sofas & Lounge Chairs",
+      "shortDescription": "Generous low-profile modular seating combining crisp architectural edges with pillowy relaxation.",
+      "designStory": "Alto balances disciplined rectilinear proportions with inviting deep cushions. Its modular islands reconfigure effortlessly between quiet reading corners and lively social salons.",
+      "material": "Textured Linen Blend, Powder-Coated Steel Legs",
+      "dimensions": "W 242 × D 102 × H 72 cm",
+      "weight": "74 kg",
+      "year": "2026",
+      "editionNote": "Modular Catalog Piece",
+      "featured": false,
+      "layoutSize": "medium",
+      "accentColor": "#C8B8FF",
+      "images": [
+        "/images/sofa-modern-grey.jpg",
+        "/images/sofa-minimal-studio.jpg",
+        "/images/sofa-spacious-lounge.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Stone Mist",
+          "hex": "#C9C5BC",
+          "finish": "Raw Linen"
+        },
+        {
+          "name": "Deep Charcoal",
+          "hex": "#20201E",
+          "finish": "Matte Wool"
+        },
+        {
+          "name": "Tangerine Clay",
+          "hex": "#FF7849",
+          "finish": "Woven Chenille"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Module Connectors",
+          "value": "Concealed anodized steel brackets"
+        },
+        {
+          "label": "Cover Care",
+          "value": "Removable tailored upholstery panels"
+        },
+        {
+          "label": "Seat Depth",
+          "value": "68 cm lounge depth"
+        }
+      ],
+      "threeDShape": "sofa",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-sora-lounge-chair",
+      "slug": "sora-timber-sling-lounge-chair",
+      "name": "Sora Timber Sling Lounge",
+      "categorySlug": "sofas-lounge",
+      "categoryName": "Sofas & Lounge Chairs",
+      "shortDescription": "Sculpted solid timber frame cradling a generous cantilevered wool cushion at a relaxed 105° rake.",
+      "designStory": "Sora celebrates exposed joinery. Thick rounded armrests transition fluidly into tapered legs, creating a tactile ritual every time your hand rests on the warm oil-finished timber.",
+      "material": "Oiled White Oak, Felted Merino Wool",
+      "dimensions": "W 78 × D 84 × H 73 cm",
+      "weight": "18 kg",
+      "year": "2025",
+      "editionNote": "Atelier Craft Edition",
+      "featured": true,
+      "layoutSize": "medium",
+      "accentColor": "#D9F36A",
+      "images": [
+        "/images/chair-gray-frame.jpg",
+        "/images/chair-midcentury-sunlit.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Graphite Wool",
+          "hex": "#4D4D4A",
+          "finish": "Smoked Oak"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#F6F1E8",
+          "finish": "Natural Oak"
+        },
+        {
+          "name": "Electric Cobalt",
+          "hex": "#455BFF",
+          "finish": "Ebonized Ash"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Backrest Angle",
+          "value": "105° ergonomic lounge rake"
+        },
+        {
+          "label": "Timber Finish",
+          "value": "Hand-rubbed matte plant oil"
+        },
+        {
+          "label": "Joinery",
+          "value": "CNC-assisted mortise & tenon"
+        }
+      ],
+      "threeDShape": "chair",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-monolith-dining",
+      "slug": "monolith-oak-atelier-dining-table",
+      "name": "Monolith Oak Dining Table",
+      "categorySlug": "dining-tables",
+      "categoryName": "Dining Tables",
+      "shortDescription": "Full-length solid European oak tabletop hovering over bold architectural pillar supports.",
+      "designStory": "Designed as the quiet anchor of daily conversation, Monolith pairs a softly chamfered 42 mm slab with sculptural cylindrical columns that preserve generous legroom around the entire perimeter.",
+      "material": "Solid European White Oak, Brushed Steel Tie-Rods",
+      "dimensions": "W 240 × D 105 × H 75 cm",
+      "weight": "98 kg",
+      "year": "2026",
+      "editionNote": "Architectural Collection",
+      "featured": true,
+      "layoutSize": "wide",
+      "accentColor": "#FF7849",
+      "images": [
+        "/images/table-dining-oak.jpg",
+        "/images/table-dining-ambient.jpg",
+        "/images/table-side-modern.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Natural Oak",
+          "hex": "#D6B78F",
+          "finish": "Matte Soap Finish"
+        },
+        {
+          "name": "Smoked Walnut",
+          "hex": "#5C4332",
+          "finish": "Natural Oil"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#ECE3D3",
+          "finish": "Bleached Ash"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Top Thickness",
+          "value": "42 mm solid stave oak"
+        },
+        {
+          "label": "Seating Capacity",
+          "value": "8–10 guests"
+        },
+        {
+          "label": "Edge Profile",
+          "value": "Soft 30° reverse bevel"
+        }
+      ],
+      "threeDShape": "table",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-solstice-dining",
+      "slug": "solstice-sculpted-round-table",
+      "name": "Solstice Gathering Table",
+      "categorySlug": "dining-tables",
+      "categoryName": "Dining Tables",
+      "shortDescription": "Warm minimalist dining table pairing softened corners with organic grain continuity.",
+      "designStory": "Solstice turns every meal into an effortless vignette. Light sweeps across its satin-matte grain while recessed apron rails give the silhouette a light, floating presence.",
+      "material": "Kiln-Dried Ash Timber, Natural Wax Seal",
+      "dimensions": "W 190 × D 95 × H 75 cm",
+      "weight": "64 kg",
+      "year": "2025",
+      "editionNote": "Core Catalog",
+      "featured": false,
+      "layoutSize": "medium",
+      "accentColor": "#B9C8AE",
+      "images": [
+        "/images/table-dining-ambient.jpg",
+        "/images/table-dining-oak.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Warm Honey Ash",
+          "hex": "#CFA87A",
+          "finish": "Satin Lacquer"
+        },
+        {
+          "name": "Charcoal Stain",
+          "hex": "#2A2A27",
+          "finish": "Open-Pore Matte"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Seating Capacity",
+          "value": "6–8 guests"
+        },
+        {
+          "label": "Leg Diameter",
+          "value": "110 mm turned timber"
+        }
+      ],
+      "threeDShape": "table",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-kanso-chair",
+      "slug": "kanso-woven-back-dining-chair",
+      "name": "Kanso Woven Dining Chair",
+      "categorySlug": "chairs",
+      "categoryName": "Chairs",
+      "shortDescription": "Steam-bent solid timber crest rail paired with breathable woven cord and softly contoured seat.",
+      "designStory": "Inspired by tactile craft traditions, Kanso invites touch along every curve. Its airy woven backrest filters daylight while offering resilient lumbar support through long evenings at the table.",
+      "material": "Steam-Bent Ash, Danish Paper Cord, Linen Pad",
+      "dimensions": "W 54 × D 52 × H 78 cm (Seat H 46 cm)",
+      "weight": "6.2 kg",
+      "year": "2026",
+      "editionNote": "Craft Heritage Series",
+      "featured": true,
+      "layoutSize": "medium",
+      "accentColor": "#D9F36A",
+      "images": [
+        "/images/chair-woven-wood.jpg",
+        "/images/chair-minimal-wood.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Natural Ash",
+          "hex": "#DFC9A6",
+          "finish": "Unbleached Cord"
+        },
+        {
+          "name": "Lime Accent",
+          "hex": "#D9F36A",
+          "finish": "Lacquered Frame"
+        },
+        {
+          "name": "Deep Charcoal",
+          "hex": "#20201E",
+          "finish": "Blackened Cord"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Backrest",
+          "value": "Hand-woven three-ply paper cord"
+        },
+        {
+          "label": "Stackability",
+          "value": "Up to 4 chairs high"
+        }
+      ],
+      "threeDShape": "chair",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-velo-chair",
+      "slug": "velo-sculpted-timber-chair",
+      "name": "Velo Sculpted Accent Chair",
+      "categorySlug": "chairs",
+      "categoryName": "Chairs",
+      "shortDescription": "Minimalist solid-wood chair with expressive curved backrest and balanced geometric posture.",
+      "designStory": "Velo reduces the chair to its joyful essentials: four poised legs, an ergonomic saddle seat, and a sweeping backrest sculpted from a single laminated curve.",
+      "material": "Solid Beech & Molded Oak Veneer",
+      "dimensions": "W 51 × D 49 × H 77 cm",
+      "weight": "5.4 kg",
+      "year": "2025",
+      "editionNote": "Studio Essential",
+      "featured": false,
+      "layoutSize": "compact",
+      "accentColor": "#455BFF",
+      "images": [
+        "/images/chair-minimal-wood.jpg",
+        "/images/chair-midcentury-sunlit.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Clear Oak",
+          "hex": "#D8BE98",
+          "finish": "Matte Varnish"
+        },
+        {
+          "name": "Electric Cobalt",
+          "hex": "#455BFF",
+          "finish": "Satin Lacquer"
+        },
+        {
+          "name": "Vibrant Tangerine",
+          "hex": "#FF7849",
+          "finish": "Satin Lacquer"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Seat Height",
+          "value": "45.5 cm"
+        },
+        {
+          "label": "Finish",
+          "value": "Water-based low-VOC matte coat"
+        }
+      ],
+      "threeDShape": "chair",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-riposo-bed",
+      "slug": "riposo-linen-platform-bed",
+      "name": "Riposo Linen Platform Bed",
+      "categorySlug": "beds",
+      "categoryName": "Beds",
+      "shortDescription": "Grounded architectural platform bed featuring soft cushioned bolster rails and warm timber edges.",
+      "designStory": "Riposo turns the bedroom into a tactile sanctuary. Its generous perimeter shelf frames crisp linen bedding while plush removable headboard pillows invite morning reading.",
+      "material": "Stonewashed European Linen, Smoked Oak Frame",
+      "dimensions": "W 216 × D 232 × H 88 cm (Queen/King Modular)",
+      "weight": "92 kg",
+      "year": "2026",
+      "editionNote": "Sanctuary Series",
+      "featured": true,
+      "layoutSize": "wide",
+      "accentColor": "#B9C8AE",
+      "images": [
+        "/images/bed-minimal-linen.jpg",
+        "/images/bed-sleek-linen.jpg",
+        "/images/bed-sunlit-minimal.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Muted Sage",
+          "hex": "#B9C8AE",
+          "finish": "Washed Linen"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#F6F1E8",
+          "finish": "Heavy Linen"
+        },
+        {
+          "name": "Soft Lavender",
+          "hex": "#C8B8FF",
+          "finish": "Brushed Cotton"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Slat System",
+          "value": "Spring-flex European beech slats"
+        },
+        {
+          "label": "Platform Height",
+          "value": "28 cm low architectural stance"
+        },
+        {
+          "label": "Headboard",
+          "value": "Removable zippered bolsters"
+        }
+      ],
+      "threeDShape": "bed",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-arch-credenza",
+      "slug": "arco-fluted-walnut-credenza",
+      "name": "Arco Fluted Credenza",
+      "categorySlug": "storage-cabinets",
+      "categoryName": "Storage & Cabinets",
+      "shortDescription": "Curved-corner walnut sideboard with rhythmic reeded panels, concealed soft-close storage, and display niche.",
+      "designStory": "Arco brings gentle geometry to functional storage. Softened pill-shaped end cabinets wrap around fluted sliding doors, concealing media cables and tableware with museum-grade calm.",
+      "material": "American Walnut Veneer, Lacquered Steel Base",
+      "dimensions": "W 200 × D 48 × H 76 cm",
+      "weight": "68 kg",
+      "year": "2026",
+      "editionNote": "Signature Storage",
+      "featured": true,
+      "layoutSize": "medium",
+      "accentColor": "#C8B8FF",
+      "images": [
+        "/images/cabinet-sideboard-modern.jpg",
+        "/images/cabinet-minimal-wood.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Oiled Walnut",
+          "hex": "#6B4C35",
+          "finish": "Fluted Timber"
+        },
+        {
+          "name": "Soft Lavender",
+          "hex": "#C8B8FF",
+          "finish": "Matte Lacquer Interior"
+        },
+        {
+          "name": "Deep Charcoal",
+          "hex": "#20201E",
+          "finish": "Stained Ash"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Interior Shelves",
+          "value": "3 height-adjustable walnut shelves"
+        },
+        {
+          "label": "Hardware",
+          "value": "Soft-close concealed European hinges"
+        },
+        {
+          "label": "Cable Management",
+          "value": "Milled rear ventilation ports"
+        }
+      ],
+      "threeDShape": "cabinet",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-atelier-cabinet",
+      "slug": "forma-minimalist-oak-cabinet",
+      "name": "Forma Oak Plinth Cabinet",
+      "categorySlug": "storage-cabinets",
+      "categoryName": "Storage & Cabinets",
+      "shortDescription": "Crisp architectural storage volume elevated on slender cylindrical legs for airy visual balance.",
+      "designStory": "Designed for entryways and dining salons alike, Forma elevates solid timber volume above the floor plane so light flows freely underneath.",
+      "material": "White Oak, Brushed Aluminum Pulls",
+      "dimensions": "W 148 × D 44 × H 84 cm",
+      "weight": "49 kg",
+      "year": "2025",
+      "editionNote": "Core Catalog",
+      "featured": false,
+      "layoutSize": "compact",
+      "accentColor": "#D9F36A",
+      "images": [
+        "/images/cabinet-minimal-wood.jpg",
+        "/images/cabinet-sideboard-modern.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Pale Oak",
+          "hex": "#D7BC95",
+          "finish": "Matte Wax"
+        },
+        {
+          "name": "Sage Lacquer",
+          "hex": "#B9C8AE",
+          "finish": "Satin Paint"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Doors",
+          "value": "Push-to-open magnetic latches"
+        },
+        {
+          "label": "Load Rating",
+          "value": "45 kg top surface capacity"
+        }
+      ],
+      "threeDShape": "cabinet",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-lumina-floor-lamp",
+      "slug": "lumina-sculptural-floor-totem",
+      "name": "Lumina Sculptural Floor Lamp",
+      "categorySlug": "lighting",
+      "categoryName": "Lighting",
+      "shortDescription": "Poised floor luminaire casting soft architectural halos across walls and textured plaster.",
+      "designStory": "Lumina treats light as a physical sculpture. A slender vertical column anchors an asymmetric diffuser that bathes adjacent surfaces in warm 2700K evening glow.",
+      "material": "Spun Aluminum, Opal Diffuser, Weighted Marble Base",
+      "dimensions": "Ø 34 × H 168 cm",
+      "weight": "11.5 kg",
+      "year": "2026",
+      "editionNote": "Lighting Monograph",
+      "featured": true,
+      "layoutSize": "medium",
+      "accentColor": "#FF7849",
+      "images": [
+        "/images/lamp-sculptural-floor.jpg",
+        "/images/lamp-shadow-wall.jpg",
+        "/images/lamp-wooden-minimal.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Vibrant Tangerine",
+          "hex": "#FF7849",
+          "finish": "Matte Powder Coat"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#F6F1E8",
+          "finish": "Chalk Matte"
+        },
+        {
+          "name": "Deep Charcoal",
+          "hex": "#20201E",
+          "finish": "Anodized Black"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Light Source",
+          "value": "Integrated dimmable LED 2700K CRI 95+"
+        },
+        {
+          "label": "Cord",
+          "value": "2.8 m woven fabric cable with foot dimmer"
+        }
+      ],
+      "threeDShape": "lamp",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-terra-pendant",
+      "slug": "terra-ceramic-pendant-light",
+      "name": "Terra Ceramic Pendant",
+      "categorySlug": "lighting",
+      "categoryName": "Lighting",
+      "shortDescription": "Hand-finished matte ceramic dome pendant delivering focused, glare-free dining illumination.",
+      "designStory": "Slip-cast in small batches, Terra celebrates subtle ceramic texture on the exterior while reflecting luminous warmth from its glazed inner curve.",
+      "material": "Slip-Cast Stoneware, Brushed Brass Canopy",
+      "dimensions": "Ø 42 × H 28 cm (Adjustable 180 cm Drop)",
+      "weight": "4.8 kg",
+      "year": "2025",
+      "editionNote": "Ceramic Lighting",
+      "featured": false,
+      "layoutSize": "compact",
+      "accentColor": "#455BFF",
+      "images": [
+        "/images/lamp-ceramic-pendant.jpg",
+        "/images/lamp-wooden-minimal.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Raw Chalk",
+          "hex": "#EDE5D6",
+          "finish": "Unglazed Bisque"
+        },
+        {
+          "name": "Cobalt Glaze",
+          "hex": "#455BFF",
+          "finish": "Satin Ceramic"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Socket",
+          "value": "E27 Warm LED compatible"
+        },
+        {
+          "label": "Canopy",
+          "value": "Matching matte ceramic ceiling rose"
+        }
+      ],
+      "threeDShape": "lamp",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-forma-vessels",
+      "slug": "forma-ceramic-vessel-trio",
+      "name": "Forma Sculptural Vessel Trio",
+      "categorySlug": "home-decor",
+      "categoryName": "Home Decor",
+      "shortDescription": "Architectural stoneware vessels and travertine tray objects shaped for playful tabletop compositions.",
+      "designStory": "Each Forma vessel plays with negative space and silhouette—curved necks, matte mineral glazes, and tactile raw clay bases meant to live together or solo on shelves and credenzas.",
+      "material": "High-Fired Stoneware, Honed Limestone",
+      "dimensions": "H 18–34 cm × Ø 12–21 cm",
+      "weight": "3.9 kg (Set)",
+      "year": "2026",
+      "editionNote": "Object Collection",
+      "featured": false,
+      "layoutSize": "medium",
+      "accentColor": "#455BFF",
+      "images": [
+        "/images/decor-ceramic-tray.jpg",
+        "/images/decor-vases-minimal.jpg",
+        "/images/decor-earthy-vases.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Limestone Chalk",
+          "hex": "#EFE8DC",
+          "finish": "Matte Mineral"
+        },
+        {
+          "name": "Terracotta Rust",
+          "hex": "#D66B47",
+          "finish": "Raw Clay"
+        },
+        {
+          "name": "Electric Cobalt",
+          "hex": "#455BFF",
+          "finish": "Satin Glaze"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Watertight",
+          "value": "Glazed interior suitable for fresh stems"
+        },
+        {
+          "label": "Craft",
+          "value": "Wheel-thrown & hand-carved details"
+        }
+      ],
+      "threeDShape": "vessel",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    },
+    {
+      "id": "prod-atelier-desk",
+      "slug": "atelier-minimal-writing-desk",
+      "name": "Atelier Studio Writing Desk",
+      "categorySlug": "office-furniture",
+      "categoryName": "Office Furniture",
+      "shortDescription": "Calm architectural workspace desk in solid ash with concealed cable trough and tactile organizer shelf.",
+      "designStory": "Built for creative minds working from sunlit studios, the Atelier Desk replaces sterile office hardware with warm natural wood, rounded edges, and clever hidden wire routing.",
+      "material": "Solid Ash Timber, Powder-Coated Steel Tray",
+      "dimensions": "W 160 × D 76 × H 74 cm",
+      "weight": "44 kg",
+      "year": "2026",
+      "editionNote": "Studio Workspace",
+      "featured": true,
+      "layoutSize": "wide",
+      "accentColor": "#B9C8AE",
+      "images": [
+        "/images/office-atelier-desk.jpg",
+        "/images/office-wood-studio.jpg",
+        "/images/office-clean-desk.jpg"
+      ],
+      "colors": [
+        {
+          "name": "Natural Ash",
+          "hex": "#DFC8A4",
+          "finish": "Sage Steel Tray"
+        },
+        {
+          "name": "Smoked Oak",
+          "hex": "#5A4636",
+          "finish": "Cobalt Steel Tray"
+        },
+        {
+          "name": "Deep Charcoal",
+          "hex": "#20201E",
+          "finish": "Lime Steel Tray"
+        }
+      ],
+      "specs": [
+        {
+          "label": "Cable Trough",
+          "value": "Full-width flip-top solid wood channel"
+        },
+        {
+          "label": "Leg Glide",
+          "value": "Brass leveling feet"
+        },
+        {
+          "label": "Surface",
+          "value": "Matte nano-oil stain-resistant finish"
+        }
+      ],
+      "threeDShape": "desk",
+      "createdAt": "2026-01-15T10:00:00.000Z",
+      "updatedAt": "2026-01-15T10:00:00.000Z"
+    }
+  ],
+  "inquiries": [],
+  "siteContent": {
+    "brandName": "MAISON FORMA",
+    "heroHeadline": "Make Space For Better Living.",
+    "heroSubheadline": "Discover thoughtfully designed furniture that brings personality, comfort, and character to every space.",
+    "heroPrimaryCta": "Explore The Collection",
+    "heroSecondaryCta": "Discover Our Design",
+    "storyEyebrow": "Design Philosophy — Editable Studio Narrative",
+    "storyHeadline": "Sculptural warmth for expressive interiors.",
+    "storyLead": "Maison Forma is a curated digital catalog showcasing contemporary furniture silhouettes, tactile natural materials, and bold chromatic harmonies.",
+    "storyBody": "This editorial showcase presents conceptual and studio furniture pieces for spatial inspiration and trade inquiry. Every text block, material note, and showroom contact entry can be customized directly from the Admin Studio.",
+    "contactEmail": "atelier@maisonforma.example",
+    "contactPhone": "+1 (000) 555-0194",
+    "showroomHours": "Tue – Sat · 10:00 – 18:30 (Editable in Admin)",
+    "showroomAddress": "Studio Showroom Placeholder · Update via Admin Dashboard",
+    "instagramUrl": "https://instagram.com",
+    "pinterestUrl": "https://pinterest.com",
+    "behanceUrl": "https://behance.net"
+  }
+}

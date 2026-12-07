@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #f6f1e8;
+  --cream-soft: #fbf8f2;
+  --cream-deep: #ece4d6;
+  --charcoal: #20201e;
+  --charcoal-soft: #3a3a36;
+  --cobalt: #455bff;
+  --tangerine: #ff7849;
+  --lavender: #c8b8ff;
+  --lime: #d9f36a;
+  --sage: #b9c8ae;
+  --background: var(--cream);
+  --foreground: var(--charcoal);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-cream: var(--cream);
+  --color-cream-soft: var(--cream-soft);
+  --color-cream-deep: var(--cream-deep);
+  --color-charcoal: var(--charcoal);
+  --color-cobalt: var(--cobalt);
+  --color-tangerine: var(--tangerine);
+  --color-lavender: var(--lavender);
+  --color-lime: var(--lime);
+  --color-sage: var(--sage);
+  --font-display: var(--font-syne);
+  --font-serif: var(--font-fraunces);
+  --font-sans: var(--font-jakarta);
+  --font-mono: var(--font-space-mono);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--cream);
+  color: var(--charcoal);
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: var(--font-jakarta), system-ui, sans-serif;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle paper grain overlay for tactile luxury editorial depth */
+.editorial-grain {
+  background-image: radial-gradient(rgba(32, 32, 30, 0.045) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(32, 32, 30, 0.25);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cobalt);
+}
+
+/* Marquee animation */
+@keyframes marquee-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+}
+
+::selection {
+  background-color: var(--lime);
+  color: var(--charcoal);
+}
