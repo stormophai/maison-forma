@@ -108,7 +108,7 @@ export function ShowroomClient({
         onOpenSearch={() => setSearchOverlayOpen(true)}
       />
 
-      <main>
+      <main className="relative z-10 bg-[#F6F1E8] shadow-[0_28px_70px_rgba(32,32,30,0.35)]">
         <HeroSection
           content={siteContent}
           totalPieces={products.length}
