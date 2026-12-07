@@ -1,4 +1,4 @@
-# MAISON FORMA — Backend & Supabase Setup Guide
+# SP TRADERS — Backend & Supabase Setup Guide
 
 The catalog works **immediately out of the box** using a persistent local JSON store (`data/catalog.json`) and local image uploads (`public/uploads/`), with full Admin CRUD, authentication, and inquiry persistence.
 

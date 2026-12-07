@@ -23,7 +23,7 @@ export default function HomePage() {
           <div className="text-center space-y-3">
             <div className="h-10 w-10 mx-auto rounded-full bg-[#455BFF] animate-pulse" />
             <p className="font-mono text-xs uppercase tracking-[0.22em] text-[#20201E]/70">
-              Loading Maison Forma Showroom...
+              Loading SP TRADERS Showroom...
             </p>
           </div>
         </div>

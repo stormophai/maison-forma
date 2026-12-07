@@ -78,8 +78,8 @@ export function AdminDashboardClient({
   initialContent,
 }: AdminDashboardClientProps) {
   const [authenticated, setAuthenticated] = useState(initialAuthenticated);
-  const [adminEmail, setAdminEmail] = useState(initialEmail || "curator@maisonforma.studio");
-  const [loginEmail, setLoginEmail] = useState("curator@maisonforma.studio");
+  const [adminEmail, setAdminEmail] = useState(initialEmail || "curator@sptraders.studio");
+  const [loginEmail, setLoginEmail] = useState("curator@sptraders.studio");
   const [loginPassword, setLoginPassword] = useState("");
   const [loginError, setLoginError] = useState<string | null>(null);
   const [loginBusy, setLoginBusy] = useState(false);

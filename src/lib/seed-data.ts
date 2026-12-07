@@ -608,7 +608,7 @@ export const SEED_PRODUCTS: Product[] = [
 ];
 
 export const SEED_SITE_CONTENT: SiteContent = {
-  brandName: "MAISON FORMA",
+  brandName: "SP TRADERS",
   heroHeadline: "Make Space For Better Living.",
   heroSubheadline:
     "Discover thoughtfully designed furniture that brings personality, comfort, and character to every space.",
@@ -617,10 +617,10 @@ export const SEED_SITE_CONTENT: SiteContent = {
   storyEyebrow: "Design Philosophy — Editable Studio Narrative",
   storyHeadline: "Sculptural warmth for expressive interiors.",
   storyLead:
-    "Maison Forma is a curated digital catalog showcasing contemporary furniture silhouettes, tactile natural materials, and bold chromatic harmonies.",
+    "SP TRADERS is a curated digital catalog showcasing contemporary furniture silhouettes, tactile natural materials, and bold chromatic harmonies.",
   storyBody:
     "This editorial showcase presents conceptual and studio furniture pieces for spatial inspiration and trade inquiry. Every text block, material note, and showroom contact entry can be customized directly from the Admin Studio.",
-  contactEmail: "atelier@maisonforma.example",
+  contactEmail: "contact@sptraders.example",
   contactPhone: "+1 (000) 555-0194",
   showroomHours: "Tue – Sat · 10:00 – 18:30 (Editable in Admin)",
   showroomAddress: "Studio Showroom Placeholder · Update via Admin Dashboard",

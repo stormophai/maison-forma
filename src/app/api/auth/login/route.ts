@@ -12,7 +12,7 @@ export async function POST(request: NextRequest) {
       email?: string;
       password?: string;
     };
-    const email = (body.email || "curator@maisonforma.studio").trim();
+    const email = (body.email || "curator@sptraders.studio").trim();
     const password = (body.password || "").trim();
 
     if (!password) {

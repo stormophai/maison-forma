@@ -28,7 +28,7 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MAISON FORMA — Next-Generation Digital Furniture Showroom",
+  title: "SP TRADERS — Next-Generation Digital Furniture Showroom",
   description:
     "Discover thoughtfully designed contemporary furniture in an interactive neo-playful luxury catalog. Sculptural silhouettes, tactile materials, and spatial inspiration.",
 };

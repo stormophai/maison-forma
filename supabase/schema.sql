@@ -1,4 +1,4 @@
--- MAISON FORMA Supabase Schema
+-- SP TRADERS Supabase Schema
 -- Run this in your Supabase SQL Editor when connecting a Supabase backend.
 
 create table if not exists categories (
